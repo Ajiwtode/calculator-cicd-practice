@@ -1,0 +1,8 @@
+version: "3"
+
+services:
+  frontend:
+    image: reminder-frontend
+    container_name: reminderfrontend
+    ports:
+      - "5000:80"
